@@ -1,0 +1,431 @@
+body {
+    font-family: Verdana;
+    line-height: 1.6;
+    background: url('snapp.PNG') center/cover no-repeat;
+    display: grid;
+    grid-template-columns: 100%;
+    min-height: 100vh;
+    margin-bottom: 1000px;
+}
+
+header {
+    background-color: rgb(7, 7, 70);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    width: 100%;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+
+}
+
+header nav ul li {
+    margin: 0 20px;
+}
+header a h1 {
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: 600;
+}
+header nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    border-radius: 20px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+header nav a:hover{
+    background-color: rgb(241, 80, 80);
+}
+/*    background: linear-gradient(rgba(26, 26, 46, 0.7), rgba(26, 26,46,0.7)) url('back.PNG') no-repeat center center/cover; */
+.content-hero {
+    background: url('snapp.PNG') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+.content-hero h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    font-weight: 600px;
+}
+
+.content-hero p {
+    font-size: 20px;
+    max-width: 600px;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.btn {
+    background-color: rgb(241, 80, 80);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    box-shadow: 1s;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: rgb(3, 3, 43);
+}
+
+footer {
+    background-color: rgb(7, 7, 70);
+    color: white;
+    text-align: center;
+
+}
+footer p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+footer nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+footer nav li {
+    padding: 0 15px;
+    
+}
+footer nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 1s ease;
+}
+
+footer nav a:hover {
+    text-decoration: underline;
+    color: red;
+}
+
+.content-about {
+    padding: 120px 0 70px 0;
+    text-align: center;
+}
+
+.content-about h2 {
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.content-about p{
+    max-width: 700px;
+    line-height: 1.8;
+    font-size: 14px;
+    margin: 0 auto;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+.portfolio-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+}
+.content-portfolio h2 {
+    margin-bottom: 30px;
+    font-size: 35px;
+
+}
+
+.content-portfolio img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    margin-bottom: 15px;
+
+}
+
+.content-portfolio {
+    padding: 60px 0;
+    text-align: center;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+.portfolio-item {
+    max-width: 400px;
+    min-width: 250px;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(104, 24, 233, 0.5);
+    background: #e0e0e0;
+    transition: transform 0.2s;
+}
+
+.portfolio-item:hover {
+    transform: scale(1.05);
+}
+
+
+.content-blog {
+    padding: 60px 0;
+    background-color: rgb(9, 9, 90);
+    color: #fff;
+}
+
+.content-blog h2 {
+    margin-bottom: 30px;
+    font-size: 25px;
+    color: red;
+    text-align: center;
+}
+
+.blog-roll {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.blog-post {
+    background-color: rgb(9, 9, 90);
+    padding: 25px;
+    margin-bottom: px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px rgba(104, 24, 233, 0.5);
+    transition: box-shadow 0.2s;
+    cursor: pointer;
+    
+
+}
+.blog-post:hover {
+    transform: translateY(-5px);
+    
+}
+
+.blog-post h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: red;
+}
+
+
+.blog-post p {
+    font-size: 14px;
+    margin-bottom: 15px;
+
+}
+
+.read-more {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.content-contact {
+    padding: 60px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.content-contact h2 {
+    margin-bottom: 30px;
+    font-size: 25px;
+
+}
+form label {
+    display: flex;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+form input, 
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+button {
+    background-color: rgb(235, 37, 37);
+    color: #ccc;
+    border: none;
+    padding: 10px 50px;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.3s;
+
+
+}
+button:hover {
+    background-color: rgb(20, 1, 1);
+}
+
+
+.content-resume {
+    padding: 100px 0;
+    text-align: center;
+}
+.content-resume h2 {
+    margin-bottom: 30px;
+    font-size: 25px;
+    color: rgb(235, 37, 37);
+}
+
+.resume-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+
+}
+.resume-section {
+    background-color: #cac2c2;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 2px 8px blue;
+    cursor: pointer;
+    transition: transform 0.2s;
+    }
+    .resume-section:hover {
+        transform: scale(1.05);
+}
+
+.resume-section ul {
+    list-style: none;
+    padding: 0;
+}
+.resume-section h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: rgb(235, 37, 37);
+
+}
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+@media (max-width: 700px) {
+    header nav ul {
+        display: none;
+        flex-direction: column;
+        background: rgb(7, 7, 70);
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        z-index: 999;
+    }
+    header nav ul.active {
+        display: flex;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    header {
+        flex-direction: row;
+        align-items: center;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
